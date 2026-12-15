@@ -1,0 +1,16 @@
+# ievangelist.github.io
+
+> GitHub Pages sites by David Pine (IEvangelist). The main site here is Aspire Day: free, community-run, one-day conferences all about Aspire.
+
+## Aspire Day
+
+- [Aspire Day London 2027](https://ievangelist.github.io/aspire-day/london/): free conference on Friday 29 January 2027 at The Building Centre, London; agenda, venue, call for speakers, sponsors and FAQ
+- [Aspire Day llms.txt](https://ievangelist.github.io/aspire-day/llms.txt): event facts and links in Markdown
+- [Code of conduct](https://ievangelist.github.io/aspire-day/code-of-conduct/): how attendees treat each other and how to report a problem
+- [Add to calendar (.ics)](https://ievangelist.github.io/aspire-day/events/london/aspire-day-london-2027.ics): iCalendar file for the London event
+
+## Optional
+
+- [Full details](https://ievangelist.github.io/llms-full.txt): everything above in one file
+- [Aspire](https://aspire.dev): the Aspire docs and project site
+- [Source](https://github.com/IEvangelist/aspire-day): the Aspire Day site repository

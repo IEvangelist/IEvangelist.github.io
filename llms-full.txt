@@ -1,0 +1,42 @@
+# Aspire Day London 2027
+
+> A free, one-day, in-person conference all about Aspire, the open-source stack for building, running and deploying distributed apps. Real talks, live demos, and the people who build Aspire.
+
+## When and where
+
+- Date: Friday 29 January 2027, 08:30 to 17:30 London time
+- Venue: The Building Centre, 26 Store St, London WC1E 7BT, United Kingdom
+- Getting there: Goodge Street station, 3 minute walk; public transport recommended
+- Capacity: 100 seats
+- Cost: free; sponsors cover lunch
+- Co-located with MAUI Day London (https://mauiday.net/london/), a separate event with separate tickets in the same building
+
+## Tickets and speaking
+
+- Tickets: opening soon, announced at https://ievangelist.github.io/aspire-day/london/
+- Call for speakers: opening soon. First-time speakers welcome. Topics include getting started, integrations, observability, testing and deployment.
+
+## Draft agenda
+
+- 08:30 Doors open and breakfast
+- 09:00 Welcome and opening session
+- 10:00 Session
+- 11:00 Session
+- 12:00 Lunch
+- 13:00 Session
+- 14:00 Session
+- 15:00 Coffee break
+- 15:30 Session
+- 16:30 Closing panel (not recorded)
+
+## FAQ
+
+- Who is it for? Anyone building with .NET and Aspire, from a first AppHost to production.
+- Is it recorded? Recording plans will be shared closer to the day. The closing panel is never recorded.
+- Is there a code of conduct? Yes: https://ievangelist.github.io/aspire-day/code-of-conduct/ (adapted from the MAUI Day Code of Conduct and the Contributor Covenant 2.0).
+
+## Links
+
+- [Event page](https://ievangelist.github.io/aspire-day/london/)
+- [Add to calendar (.ics)](https://ievangelist.github.io/aspire-day/events/london/aspire-day-london-2027.ics)
+- [Aspire](https://aspire.dev)
