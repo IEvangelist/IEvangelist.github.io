@@ -1,6 +1,6 @@
 # Aspire Day London 2027
 
-> A free, one-day, in-person conference all about Aspire, the open-source stack for building, running and deploying distributed apps. Real talks, live demos, and the people who build Aspire.
+> A free, one-day, in-person conference all about Aspire, the code-first, agent-ready way to model, run, observe and deploy distributed apps in any language. Real talks, live demos, and the people who build Aspire.
 
 ## When and where
 
@@ -14,7 +14,7 @@
 ## Tickets and speaking
 
 - Tickets: opening soon, announced at https://ievangelist.github.io/aspire-day/london/
-- Call for speakers: opening soon. First-time speakers welcome. Topics include getting started, integrations, observability, testing and deployment.
+- Call for speakers: opening soon. First-time speakers welcome. Topics include getting started, integrations, observability, testing, deployment and agentic apps.
 
 ## Draft agenda
 
@@ -31,7 +31,7 @@
 
 ## FAQ
 
-- Who is it for? Anyone building with .NET and Aspire, from a first AppHost to production.
+- Who is it for? Anyone building distributed apps. Aspire's code-first AppHost, in C# or TypeScript, models and runs your services in Python, JavaScript, Go, Java, .NET and containers, then observes and deploys them. Bring your stack.
 - Is it recorded? Recording plans will be shared closer to the day. The closing panel is never recorded.
 - Is there a code of conduct? Yes: https://ievangelist.github.io/aspire-day/code-of-conduct/ (adapted from the MAUI Day Code of Conduct and the Contributor Covenant 2.0).
 
